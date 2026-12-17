@@ -429,6 +429,22 @@ export default {
     return new Response(
       "PythonSL DNS IFM ativo. Endpoints: POST /dns-ifm (binário), POST /stations, GET /stations.",
       { status: 200 }
+      const CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, Authorization",
+};
+
+function withCors(headers = {}, status = 200) {
+  return {
+    status,
+    headers: {
+      ...CORS_HEADERS,
+      ...headers,
+    },
+  };
+}
+    
     );
   },
 };

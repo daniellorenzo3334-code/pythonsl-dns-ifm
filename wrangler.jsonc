@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pythonsl-dns-ifm",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-16",
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pythonsl-ifm-db",
+      "database_id": "40a3c80c-fc68-480c-98a5-4d9e51133c7b"
+    }
+  ]
+}
